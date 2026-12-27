@@ -14,3 +14,4 @@ movie = {
 }
 print(movie)
 
+ticket={}
